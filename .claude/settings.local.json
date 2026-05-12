@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python manage.py check)",
+      "Bash(pip install *)",
+      "PowerShell(cd \"C:\\\\Users\\\\caioc\\\\OneDrive\\\\Documentos\\\\TCC\\\\api open cv\"; $env:DJANGO_SECRET_KEY='dev-secret-key-change-in-prod'; python manage.py check)",
+      "PowerShell(cd \"C:\\\\Users\\\\caioc\\\\OneDrive\\\\Documentos\\\\TCC\\\\api open cv\"; $env:DJANGO_SECRET_KEY='dev-secret-key'; python manage.py test faces.tests.test_services.PersonModelTest 2>&1)",
+      "PowerShell(cd \"C:\\\\Users\\\\caioc\\\\OneDrive\\\\Documentos\\\\TCC\\\\api open cv\"; $env:DJANGO_SECRET_KEY='dev-secret-key'; python manage.py makemigrations faces 2>&1)",
+      "PowerShell(cd \"C:\\\\Users\\\\caioc\\\\OneDrive\\\\Documentos\\\\TCC\\\\api open cv\"; $env:DJANGO_SECRET_KEY='dev-secret-key'; python manage.py migrate 2>&1)",
+      "Bash(python manage.py test faces.tests.test_services.PersonModelTest -v 2)",
+      "Bash(export DJANGO_SECRET_KEY='dev-secret-key')",
+      "Bash(python manage.py test faces.tests.test_services)",
+      "Bash(python manage.py test faces.tests.test_services -v 2)",
+      "Bash(DJANGO_SECRET_KEY='test-key-for-testing-only' python manage.py test faces.tests.test_services -v 2)",
+      "Bash(python3)",
+      "Bash(DJANGO_SECRET_KEY='test' python3)",
+      "PowerShell(cd \"C:\\\\Users\\\\caioc\\\\OneDrive\\\\Documentos\\\\TCC\\\\api open cv\"; $env:DJANGO_SECRET_KEY='dev-secret-key'; python manage.py test faces.tests.test_views.RegisterViewTest 2>&1)",
+      "PowerShell(cd \"C:\\\\Users\\\\caioc\\\\OneDrive\\\\Documentos\\\\TCC\\\\api open cv\"; $env:DJANGO_SECRET_KEY='dev-secret-key'; python manage.py test faces.tests 2>&1)",
+      "Bash(DJANGO_SECRET_KEY='dev-secret-key' python manage.py test faces)",
+      "Bash(DJANGO_SECRET_KEY='dev-secret-key' python manage.py test faces.tests.test_views.VerifyViewTest)",
+      "Bash(DJANGO_SECRET_KEY='dev-secret-key' python manage.py test faces -v 2)",
+      "Bash(python manage.py test faces.tests.test_views.VerifyViewTest -v 2)",
+      "Bash(DJANGO_SECRET_KEY=test-secret python manage.py test faces.tests.test_views.VerifyViewTest -v 2)",
+      "Bash(DJANGO_SECRET_KEY=test-secret python manage.py test faces.tests.test_views -v 2)",
+      "Bash(DJANGO_SECRET_KEY='dev-secret-key' DEBUG=True ALLOWED_HOSTS='localhost,127.0.0.1' python manage.py migrate)",
+      "Bash(pip show *)",
+      "Bash(DJANGO_SECRET_KEY='dev-secret-key' DEBUG=True ALLOWED_HOSTS='localhost,127.0.0.1' python manage.py check --deploy)",
+      "Bash(python -c ' *)",
+      "Bash(DJANGO_SECRET_KEY='dev-secret-key' python manage.py shell -c \"from faces.models import Person; count = Person.objects.count\\(\\); Person.objects.all\\(\\).delete\\(\\); print\\(f'{count} registro\\(s\\) deletado\\(s\\)'\\)\")"
+    ]
+  }
+}
